@@ -5,10 +5,10 @@
   "start_url": "/soul-it/index.html",
   "scope": "/soul-it/",
   "display": "standalone",
-  "background_color": "#c4501a",
-  "theme_color": "#c4501a",
+  "background_color": "#1f5c3f",
+  "theme_color": "#1f5c3f",
   "icons": [
-    { "src": "/soul-it/apple-touch-icon.png?v=20261102", "sizes": "180x180", "type": "image/png" },
-    { "src": "/soul-it/icon-512.png?v=20261102", "sizes": "512x512", "type": "image/png" }
+    { "src": "/soul-it/apple-touch-icon.png?v=20261213", "sizes": "180x180", "type": "image/png" },
+    { "src": "/soul-it/icon-512.png?v=20261213", "sizes": "512x512", "type": "image/png" }
   ]
 }
