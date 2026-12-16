@@ -13,7 +13,7 @@ I secolo | nominato nel libro dell'Apocalisse, alla guida delle schiere celesti 
 493 | appare una terza volta al vescovo Lorenzo, fermandoLo mentre sta per consacrare la grotta — dichiara di averla già consacrata Lui stesso, all'origine del titolo di "Basilica Celeste" del santuario (l'unica basilica al mondo mai consacrata da mano umana) e della data della festa del 29 settembre
 590 | appare sopra il mausoleo di Adriano a Roma durante una pestilenza, rinfoderando la Sua spada nel momento in cui la peste cessa — il luogo viene rinominato Castel Sant'Angelo in Suo onore
 708 | appare al vescovo Autberto di Avranches, esortandoLo a costruire una chiesa su un'isola di marea — l'origine di Mont-Saint-Michel
-1886 | dopo una visione delle prove che attendono la Chiesa, ispira papa Leone XIII a scrivere la preghiera a San Michele
+1886 | papa Leone XIII fa aggiungere la [preghiera a San Michele](post.html?p=prayers/preghiera-a-san-michele.txt) alle preghiere recitate in ginocchio dopo la Messa letta. il racconto di una visione che l'avrebbe ispirata è una tradizione pia, non un fatto documentato
 1949 | dichiarato patrono e protettore della polizia da papa Pio XII
 1969 | la Sua festa viene unita a quelle di Gabriele e Raffaele in un unico giorno, il 29 settembre, nel calendario romano riformato
 
@@ -37,3 +37,4 @@ I secolo | nominato nel libro dell'Apocalisse, alla guida delle schiere celesti 
 ↳ versetto: [Isaia 54:17](post.html?p=bible/isaiah_54-17.txt) — nessun'arma avrà successo *
 ↳ versetto: [Proverbi 13:10](post.html?p=bible/proverbs_13-10.txt) — l'orgoglio porta ai litigi
 ↳ versetto: [Giovanni 8:44](post.html?p=bible/john_8-44.txt) — padre della menzogna
+↳ preghiera: [preghiera a San Michele](post.html?p=prayers/preghiera-a-san-michele.txt)
